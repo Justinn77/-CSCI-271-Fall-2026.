@@ -1,1 +1,1 @@
-This project..
+This project I learned how to use variables to store information. I created a program that ask the user to enter their name and age which then uses the information to print out a greeting. This also taught me how to use cin and cout. The ability to use different data types was also something that I will benefit from for future code which I gained from this project. 
