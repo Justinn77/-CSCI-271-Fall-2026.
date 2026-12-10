@@ -1,1 +1,1 @@
-This project is..
+For assignment 3 I worked on two separate programs. I was able to put into play if, else if, and else which makes the code respond differently based upon the information that is entered. My first program consisted of checking temperatures for whether hot, cold, or mild. My second program consisted of me creating a program that checked whether a person qualified for a discount based on their age and membership status. I gained the ability of learning how to use Boolean logic and comparison operators. 
